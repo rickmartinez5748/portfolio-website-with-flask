@@ -1,0 +1,23 @@
+
+<!--This is the html file for the weather website-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sudbury Weather</title>
+  <link rel="stylesheet" href="static/assets/css/weather.css">
+</head>
+<body>
+  <div class="page-container">
+
+    <div class="weather-box">
+      <h1>City: Sudbury</h1>
+      <p class="temperature">Temperature: {{ temperature }}°C</p>
+      <p class="description">Description: {{ description }}</p>
+    </div>
+
+    <a href="{{ url_for('index') }}" class="return-btn">Return to My Personal Page</a>
+
+  </div>
+</body>
+</html>
